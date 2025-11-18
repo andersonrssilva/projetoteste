@@ -1,0 +1,11 @@
+1.  O que é o Git?
+2.  Para que serve o GitHub?
+3.  O que é um repositório?
+4.  O que é um commit?
+5.  Para que serve o comando git add?
+6.  O que o comando git push faz?
+7.  O que significa “clonar um repositório”?
+8.  O que é uma branch?
+9.  O que é um Pull ?
+
+10. Qual a diferença entre Git e GitHub?
